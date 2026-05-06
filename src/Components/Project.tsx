@@ -6,22 +6,22 @@ export default function Project() {
       id: 1,
       title: "React Routes",
       description: "Guide to implement client-side routing in a React application and design a multi-page interface using Bootstrap.", 
-      image: "src/assets/BookRequest.png",
+      image: "public/BookRequest.png",
       path: "https://jampizan.github.io/mg-lab6-pizan/" 
     },
     {
       id: 2,
       title: "Typescript and Rendering",
       description: "Creating a simple student dashboard with conditional rendering, lists, and fragments.",
-      image: "src/assets/it.png",
+      image: "public/it.png",
       path: "https://jampizan.github.io/FG_LAB2_Pizan//"
     },
     {
       id: 3,
       title: "Portfolio",
       description: "An interactive personal portfolio built with React and TypeScript that showcases my creative projects and skills in web development and visual storytelling.",
-      image: "src/assets/portfolio.png",
-      path: "/project/web"
+      image: "public/portfolio.png",
+      path: "https://jampizan.githubp.io/my_portfolio/"
     }
   ];
 

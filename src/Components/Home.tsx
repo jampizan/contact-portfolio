@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 
 export default function Home() {
   const styles = {
@@ -73,7 +72,7 @@ export default function Home() {
       <main style={styles.mainContent}>
         <div style={styles.imageContainer}>
           <img 
-            src="src/assets/jampizan.jpg" 
+            src="public/jampizan.jpg" 
             alt="Mai" 
             style={styles.image} 
           />
