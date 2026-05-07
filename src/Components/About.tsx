@@ -2,8 +2,8 @@
 export default function About() {
   const styles = {
     container: {
-      backgroundColor: "#ffdbda",
-      color: "#db7fbe",
+      backgroundColor: "#ffffff",
+      color: "#000000",
       minHeight: "100vh",
       display: "flex",
       alignItems: "center",
@@ -15,12 +15,12 @@ export default function About() {
       maxWidth: "750px", 
       textAlign: "center" as const,
     },
-    header: {
-      fontFamily: "'Playfair Display', serif", 
-      fontSize: "52px",
-      fontWeight: "700",
-      marginBottom: "35px",
-      letterSpacing: "-1px",
+   header: {
+        fontFamily: "'Victor mono",
+        fontSize: "52px",
+        color: "#000000", 
+        marginBottom: "20px",
+        fontWeight: "bold",
     },
     paragraph: {
       fontSize: "1.2rem",

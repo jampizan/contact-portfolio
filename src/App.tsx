@@ -8,7 +8,7 @@ import Navbar from './Components/Navbar';
 
 function App() {
   const appStyles = {
-    backgroundColor: "#ffdbda",
+    backgroundColor: "#ffffff",
     scrollBehavior: "smooth" as const, 
   };
 

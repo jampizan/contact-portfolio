@@ -6,29 +6,29 @@ export default function Project() {
       id: 1,
       title: "React Routes",
       description: "Guide to implement client-side routing in a React application and design a multi-page interface using Bootstrap.", 
-      image: "public/BookRequest.png",
+      image: "src/assets/BookRequest.png",
       path: "https://jampizan.github.io/mg-lab6-pizan/" 
     },
     {
       id: 2,
       title: "Typescript and Rendering",
-      description: "Creating a simple student dashboard with conditional rendering, lists, and fragments.",
-      image: "public/it.png",
-      path: "https://jampizan.github.io/FG_LAB2_Pizan//"
+      description: "A student dashboard project demonstrating conditional rendering and list management using TypeScript and React fragments.",
+      image: "src/assets/it.png",
+      path: "https://jampizan.github.io/FG_LAB2_Pizan/"
     },
     {
       id: 3,
-      title: "Portfolio",
-      description: "An interactive personal portfolio built with React and TypeScript that showcases my creative projects and skills in web development and visual storytelling.",
-      image: "public/portfolio.png",
-      path: "https://jampizan.githubp.io/my_portfolio/"
+      title: "React and Typescript",
+      description: "Creating a simple student dashboard with conditional rendering, lists, and fragments.",
+      image: "src/assets/student portal.png",
+      path: "https://jampizan.github.io/student-portal-/#/"
     }
   ];
 
   const styles = {
     container: {
-      backgroundColor: "#ffdbda",
-      color: "#db7fbe",
+      backgroundColor: "#ffffff",
+      color: "#000000",
       minHeight: "100vh",
       padding: "80px 10%",
       fontFamily: "Victor mono",
@@ -59,7 +59,7 @@ export default function Project() {
       aspectRatio: "16/9",
       objectFit: "cover" as const,
       marginBottom: "25px",
-      border: "10px solid #db7fbe",
+      border: "5px solid #000000",
     },
     projectTitle: {
       fontSize: "1.1rem",

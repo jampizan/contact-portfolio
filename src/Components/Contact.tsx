@@ -64,7 +64,7 @@ export default function Contact() {
 
   const styles = {
     container: {
-        backgroundColor: "#db7fbe",
+        backgroundColor: "#000000",
       maxWidth: "500px",
       margin: "60px auto",
       padding: "30px",
@@ -76,8 +76,8 @@ export default function Contact() {
       marginBottom: "15px",
       padding: "12px",
       borderRadius: "8px",
-      border: "1px solid #ffdbda",
-      outlineColor: "#7b3d67", 
+      border: "1px solid #ffffff",
+      outlineColor: "#ffffff", 
       boxSizing: "border-box" as const
     },
     button: {
@@ -85,7 +85,7 @@ export default function Contact() {
       padding: "12px",
       borderRadius: "8px",
       border: "none",
-      backgroundColor: "#db7fbe", 
+      backgroundColor: "#000000", 
       color: "white",
       fontWeight: "bold" as const,
       cursor: loading ? "not-allowed" : "pointer",
@@ -101,7 +101,7 @@ export default function Contact() {
 
   return (
     <div style={styles.container}>
-      <h2 style={{ color: "#0a0b0b", textAlign: "center", marginBottom: "20px" }}>Contact</h2>
+      <h2 style={{ color: "#ffffff", textAlign: "center", marginBottom: "20px" }}>Contact</h2>
       <form onSubmit={handleSubmit}>
         <input
           type="text"

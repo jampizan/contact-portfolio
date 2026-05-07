@@ -2,15 +2,15 @@
 export default function Home() {
   const styles = {
     container: {
-      backgroundColor: "#ffdbda", 
-      color: "#db7fbe",
+      backgroundColor: "#ffffff", 
+      color: "#000000",
       minHeight: "100vh",
       fontFamily: "Victor Mono",
       display: "flex",
       flexDirection: "column" as const,
     },
     header: {
-      backgroundColor: "#db7fbe", 
+      backgroundColor: "#000000", 
       padding: "20px 60px",
       display: "flex",
       justifyContent: "flex-end",
@@ -40,7 +40,7 @@ export default function Home() {
       width: "420px",
       height: "auto",
       display: "block",
-      boxShadow: "0 10px 30px #fcbfe8",
+      boxShadow: "2 10px 30px #000000",
     },
     textSection: {
       maxWidth: "550px",
@@ -71,11 +71,11 @@ export default function Home() {
 
       <main style={styles.mainContent}>
         <div style={styles.imageContainer}>
-          <img 
-            src="public/jampizan.jpg" 
-            alt="Mai" 
-            style={styles.image} 
-          />
+            <img 
+                src="src/assets/jampizan.jpg"
+                alt="Mai"
+                style={styles.image}
+            />
         </div>
 
         <div style={styles.textSection}>

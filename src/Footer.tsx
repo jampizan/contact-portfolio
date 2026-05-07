@@ -1,10 +1,10 @@
 export default function Footer() {
   const styles = {
     footer: {
-      backgroundColor: "#ffdbda",
-      color: "#000000",
+      backgroundColor: "#000000",
+      color: "#ffffff",
       padding: "40px 60px",
-      borderTop: "1px solid rgba(0, 0, 0, 0.1)",
+      borderTop: "1px solid rgba(250, 245, 245, 0.1)",
       textAlign: "center" as const,
       fontFamily: "'Inter', sans-serif",
     },
@@ -15,7 +15,7 @@ export default function Footer() {
     },
     location: {
       fontSize: "0.85rem",
-      color: "#000000", 
+      color: "#cc5e2b", 
       fontWeight: "500",
     }
   };
